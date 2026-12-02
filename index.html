@@ -1413,7 +1413,7 @@ button,input,select,textarea{font-family:'Marcellus',serif}
     <svg class="vinyl-icon-pause" viewBox="0 0 24 24" fill="#4A7BB7" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
   </div>
 </button>
-<audio id="bgAudio" loop preload="none"><source src="https://bsjoelxktbvlavfoozhk.supabase.co/storage/v1/object/public/fotos-clientes/audio/boda-luis-e-ivonne/cancion-pacto.mp3" type="audio/mpeg"></audio>
+<audio id="bgAudio" loop preload="none"><source src="cancion-hasta-mi-final.mp3?v=1" type="audio/mpeg"></audio>
 <div id="env-flash"></div>
 
 <div id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada" aria-hidden="true">
@@ -2236,7 +2236,7 @@ window.addEventListener('load',initSectionFades);
    - Si el archivo de la cancion falla (404, host caido, HTML en vez de mp3) se usa una de respaldo. */
 (function(){
   if(window.__elyAudio2) return; window.__elyAudio2=1;
-  var FALLBACK='https://boda-isaac-y-claudia.vercel.app/cancion.mp3';
+  var FALLBACK='cancion-hasta-mi-final.mp3?r=2';
   var forced=false, gestured=false;
   function A(){ return document.querySelector('audio'); }
   function toFallback(a){
